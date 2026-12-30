@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B1F3A">
+<meta name="description" content="Nijat (निजात) — Islamic Debt Relief Planner. A calm, step-by-step path to becoming debt-free.">
+<title>Nijat (निजात) — Islamic Debt Relief Planner</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Ccircle cx='30' cy='32' r='18' fill='%23C9A66B'/%3E%3Ccircle cx='38' cy='28' r='15' fill='%230B1F3A'/%3E%3Ccircle cx='43' cy='41' r='5' fill='%2310B981'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--green:#10B981;--gold:#C9A66B;--slate:#F8FAFC;--white:#fff;--ink:#16263f;--muted:#64748b;--line:#e2e8f0;--red:#b4533c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans','Noto Sans Devanagari',system-ui,sans-serif;background:var(--slate);color:var(--ink);line-height:1.55;-webkit-tap-highlight-color:transparent}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+h2{font-size:1.25rem;margin-bottom:12px;color:var(--navy)}
+h3{font-size:1rem;margin-bottom:8px;color:var(--navy)}
+a{color:#047857}
+.topbar{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;display:flex;align-items:center;gap:8px;padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top))}
+.brand{font-weight:800;margin-right:auto;font-size:1.1rem}.brand span{color:var(--gold)}
+.topbar button{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius:999px;min-height:40px;padding:6px 12px;font-size:.82rem;font-weight:600}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;object-fit:cover}
+.uname{font-size:.85rem;max-width:130px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+main{padding:16px 14px 100px;max-width:900px;margin:0 auto}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:20;display:flex;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;min-width:0;background:none;border:0;border-top:3px solid transparent;padding:7px 2px;font-size:.68rem;font-weight:600;color:var(--muted)}
+nav button b{display:block;font-size:1.2rem;line-height:1.3}
+nav button.on{color:var(--navy);border-top-color:var(--green)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 2px 10px rgba(11,31,58,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.stat small{color:var(--muted);font-size:.75rem;display:block}.stat strong{font-size:1.2rem;color:var(--navy);word-break:break-word}
+.dua{background:var(--navy);color:#fff;border-color:var(--navy)}.dua h3{color:var(--gold)}
+.arabic{font-family:'Amiri',serif;direction:rtl;text-align:right;font-size:1.55rem;line-height:2.1;margin:6px 0}
+.ref{color:var(--gold);font-weight:700;font-size:.8rem}
+.muted{color:var(--muted);font-size:.85rem}
+.btn{background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:12px;min-height:44px;padding:9px 16px;font-weight:700;font-size:.9rem}
+.btn.green{background:var(--green);border-color:var(--green);color:#052e21}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn.danger{background:#fff;color:var(--red);border-color:#efd3cc}
+.btn.sm{min-height:38px;padding:5px 12px;font-size:.8rem}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.between{justify-content:space-between}
+label{display:block;font-size:.82rem;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;background:#fff;min-height:44px;font-size:16px}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:0;accent-color:var(--green);flex:none}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:8px 0}
+.bar{height:10px;background:#e8eef5;border-radius:99px;overflow:hidden;margin:6px 0 10px}
+.bar i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .5s}
+.badge{display:inline-block;font-size:.68rem;font-weight:700;border-radius:99px;padding:2px 9px;background:#e2e8f0}
+.badge.riba{background:#f8e1da;color:#8a3520}.badge.qarz{background:#d1fae5;color:#065f46}.badge.fraud{background:#f5ead3;color:#7a5a20}
+.note{border-left:4px solid var(--gold);background:#fffaf0;border-radius:10px;padding:10px 12px;margin-bottom:14px;font-size:.87rem}
+.note.good{border-color:var(--green);background:#ecfdf5}
+.pay{display:flex;justify-content:space-between;gap:10px;align-items:center;border-top:1px solid var(--line);padding:9px 0}
+.pay .btn{white-space:nowrap}
+.seg{display:flex;gap:6px;margin-bottom:10px}.seg button{flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;min-height:44px;font-size:.78rem;font-weight:700;padding:6px}
+.seg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+ul{padding-left:20px}li{margin-bottom:6px}
+dialog{border:0;border-radius:18px;padding:18px;width:min(520px,94vw);max-height:90vh;margin:auto;color:var(--ink)}
+dialog::backdrop{background:rgba(11,31,58,.6)}
+#toast{position:fixed;left:14px;right:14px;bottom:86px;max-width:460px;margin:0 auto;background:var(--navy);color:#fff;border-radius:12px;padding:12px 14px;z-index:60;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#toast button{background:var(--gold);border:0;border-radius:8px;padding:6px 12px;font-weight:700;color:var(--navy)}
+#gate{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 80% 0,#1c3f6e,var(--navy) 60%)}
+.login{background:#fff;border-radius:22px;padding:28px 22px;width:min(400px,100%);text-align:center}
+.login h1{color:var(--navy);font-size:1.8rem}
+.login .btn{width:100%;margin-top:18px}
+.confetti{position:fixed;top:-12px;width:8px;height:14px;z-index:70;pointer-events:none;animation:fall 2.6s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.confetti{display:none}.bar i{transition:none}}
+@media(min-width:860px){
+ nav{top:61px;right:auto;width:210px;flex-direction:column;justify-content:flex-start;border-top:0;border-right:1px solid var(--line);padding:12px 8px}
+ nav button{flex:none;display:flex;gap:10px;align-items:center;border:0;border-radius:10px;padding:12px;font-size:.9rem}
+ nav button.on{background:#ecfdf5}
+ main{margin-left:max(210px,calc(50% - 345px));padding:24px 24px 40px}
+ .grid{grid-template-columns:repeat(4,1fr)}
+ #toast{bottom:20px}
+}
+@media(max-width:560px){.uname{display:none}}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <div class="login">
+    <h1>Nijat · निजात</h1>
+    <p id="tagline" class="muted"></p>
+    <p class="arabic" lang="ar">اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ</p>
+    <button class="btn" id="loginBtn" data-act="login" disabled></button>
+    <p id="loginMsg" class="muted" role="status" style="margin-top:12px"></p>
+    <div class="row" style="justify-content:center;margin-top:14px">
+      <button class="btn ghost sm" data-act="lang"></button>
+      <button class="btn ghost sm" data-act="install" data-install hidden></button>
+    </div>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand">Nijat <span>निजात</span></div>
+    <button data-act="install" data-install hidden></button>
+    <button data-act="lang"></button>
+    <span id="userBox" class="row"></span>
+    <button data-act="logout" id="logoutBtn"></button>
+  </header>
+  <nav id="nav"></nav>
+  <main id="view"></main>
+</div>
+
+<dialog id="modal"></dialog>
+<div id="toast" hidden role="status"></div>
+
+<script type="module">
+/* =====================================================================
+   1. FIREBASE CONFIG — paste your own values here (see README.md)
+   ===================================================================== */
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT.appspot.com",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+const FB = "https://www.gstatic.com/firebasejs/10.14.1/";
+const SCHEMA = "1.0", MAX_AMT = 1e11, MAX_MONTHS = 600;
+
+/* =====================================================================
+   2. STATE & SCHEMA
+   ===================================================================== */
+const store = {
+  get(k){ try{ return localStorage.getItem(k) }catch{ return null } },
+  set(k,v){ try{ localStorage.setItem(k,v) }catch{} }
+};
+let lang = store.get('nijat.lang') === 'hi' ? 'hi' : 'en';
+const L = (en,hi) => lang === 'hi' ? hi : en;
+
+const blank = () => ({
+  version: SCHEMA,
+  profile: { strategy:'islamic', hardship:{ steps:{}, assets:[], cuts:[] } },
+  income: { mode:'fixed', fixed:0, min:0, avg:0, expenses:{ rent:0, grocery:0, utilities:0, family:0, other:0 } },
+  debts: [], payments: [], updatedAt: 0
+});
+
+const num = v => { const n = typeof v === 'number' ? v : parseFloat(String(v ?? '').replace(/[₹,\s]/g,'')); return Number.isFinite(n) && n > 0 ? Math.min(Math.round(n*100)/100, MAX_AMT) : 0 };
+const obj = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+const arr = v => Array.isArray(v) ? v : [];
+const str = (v,n=500) => String(v ?? '').slice(0,n);
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,8);
+const safeId = v => /^[\w-]{1,60}$/.test(String(v)) ? String(v) : uid();
+
+/* Normalises stored/imported data. Unknown top-level and profile keys are kept,
+   so future modules (Zakat, Sadaqah...) survive older builds. */
+function migrate(raw){
+  const r = obj(raw), b = blank(), p = obj(r.profile), h = obj(p.hardship), i = obj(r.income), e = obj(i.expenses);
+  const expenses = {}; for (const k in b.income.expenses) expenses[k] = num(e[k]);
+  return { ...r, version: SCHEMA,
+    profile: { ...p, strategy: ['islamic','snowball','proportional'].includes(p.strategy) ? p.strategy : 'islamic',
+      hardship: { steps: obj(h.steps),
+        assets: arr(h.assets).map(a => ({ id:safeId(a?.id), name:str(a?.name,80), value:num(a?.value), done:!!a?.done })),
+        cuts: arr(h.cuts).map(a => ({ id:safeId(a?.id), name:str(a?.name,80), value:num(a?.value), done:!!a?.done })) } },
+    income: { mode: i.mode === 'variable' ? 'variable' : 'fixed', fixed:num(i.fixed), min:num(i.min), avg:num(i.avg), expenses },
+    debts: arr(r.debts).filter(d => d && typeof d === 'object').map(d => ({ ...d,
+      id:safeId(d.id), lender:str(d.lender,80), category: ['riba','qarz','fraud'].includes(d.category) ? d.category : 'qarz',
+      total:num(d.total), paidBefore:num(d.paidBefore), rate:Math.min(num(d.rate),200), emi:num(d.emi),
+      priority: ['high','medium','low'].includes(d.priority) ? d.priority : 'medium', needy:!!d.needy, notes:str(d.notes) })),
+    payments: arr(r.payments).filter(x => x && num(x.amount) > 0).map(x => ({ id:safeId(x.id), debtId:safeId(x.debtId), amount:num(x.amount),
+      date: /^\d{4}-\d{2}-\d{2}$/.test(x.date) ? x.date : today(), note:str(x.note,120) })),
+    updatedAt: Number(r.updatedAt) || 0 };
+}
+
+let S = blank(), user = null, tab = 'dash', showMonths = 12, syncState = 'loading', ready = false;
+let auth, db, fbAuth, fbStore, unsub = null, installEvt = null;
+let tplLender = '', tplType = 'installment', tplLang = null;
+
+/* =====================================================================
+   3. FORMATTING & CALCULATIONS
+   ===================================================================== */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr = n => (n < 0 ? '−' : '') + '₹' + Math.abs(Math.round((n||0)*100)/100).toLocaleString('en-IN',{maximumFractionDigits:2});
+function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}` }
+const monthName = i => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth()+i); return d.toLocaleDateString(lang==='hi'?'hi-IN':'en-IN',{month:'long',year:'numeric'}) };
+const sum = (a,f) => a.reduce((t,x) => t + f(x), 0);
+const paise = n => Math.round(n*100);
+
+const paymentsFor = id => S.payments.filter(p => p.debtId === id);
+const paidOf = d => d.paidBefore + sum(paymentsFor(d.id), p => p.amount);
+const balOf = d => Math.max(0, (paise(d.total) - paise(paidOf(d))) / 100);
+const expensesTotal = () => sum(Object.values(S.income.expenses), v => v);
+const baseIncome = () => S.income.mode === 'fixed' ? S.income.fixed : S.income.min;
+const capacity = () => baseIncome() - expensesTotal();
+const activeDebts = () => S.debts.filter(d => d.category !== 'fraud' && balOf(d) > 0);
+const hasProfile = () => baseIncome() > 0 || expensesTotal() > 0;
+
+/* Order in which extra surplus is attacked. */
+function ordered(list, strategy){
+  const rank = { high:0, medium:1, low:2 };
+  const stage = d => d.category === 'riba' ? 0 : (d.needy || d.priority === 'high') ? 1 : 2;
+  return [...list].sort((a,b) => strategy === 'snowball'
+    ? a.bal - b.bal
+    : stage(a) - stage(b)
+      || (stage(a) === 0 ? b.rate - a.rate : 0)
+      || (stage(a) === 1 ? (b.needy - a.needy) : rank[a.priority] - rank[b.priority])
+      || a.bal - b.bal);
+}
+
+/* Split `money` (integer paise) across items by weight, never above each cap. Exact to the paisa. */
+function split(money, items){
+  const out = items.map(() => 0);
+  let left = money, open = items.map((x,i) => i).filter(i => items[i].cap > 0);
+  while (left > 0 && open.length){
+    const W = sum(open, i => items[i].weight) || 1, pool = left;
+    let moved = 0;
+    for (const i of open){
+      const give = Math.min(items[i].cap - out[i], Math.floor(pool * items[i].weight / W), left);
+      out[i] += give; left -= give; moved += give;
+    }
+    open = open.filter(i => out[i] < items[i].cap);
+    if (!moved){ for (const i of open){ if (!left) break; out[i]++; left--; } open = open.filter(i => out[i] < items[i].cap); }
+  }
+  return out;
+}
+
+/* Month-by-month simulation. All money is integer paise. */
+function simulate(monthlyCap, strategy){
+  const debts = activeDebts().map(d => ({ ...d, bal: paise(balOf(d)) }));
+  const result = { months:[], done: !debts.length, interest:0, short:false };
+  if (!debts.length || monthlyCap <= 0) return result;
+  const ym = today().slice(0,7);
+  const paidNow = {};
+  for (const p of S.payments) if (p.date.startsWith(ym)) paidNow[p.debtId] = (paidNow[p.debtId]||0) + paise(p.amount);
+  const paidThisMonth = sum(S.debts.filter(d => d.category !== 'fraud'), d => paidNow[d.id] || 0);
+
+  for (let m = 0; m < MAX_MONTHS; m++){
+    for (const d of debts) if (d.bal > 0 && d.category === 'riba'){
+      const int = Math.round(d.bal * d.rate / 1200); d.bal += int; result.interest += int;
+    }
+    const live = debts.filter(d => d.bal > 0);
+    let money = paise(monthlyCap) - (m === 0 ? paidThisMonth : 0);
+    money = Math.max(0, money);
+    const pay = new Map();
+    const give = (d,amt) => { if (amt > 0){ d.bal -= amt; money -= amt; pay.set(d.id,(pay.get(d.id)||0)+amt); } };
+
+    if (strategy === 'proportional'){
+      const parts = split(money, live.map(d => ({ weight:d.bal, cap:d.bal })));
+      if (m === 0) result.short = live.some((d,i) => d.category === 'riba' && d.emi > 0 && parts[i] + (paidNow[d.id]||0) < Math.min(paise(d.emi), d.bal));
+      live.forEach((d,i) => give(d, parts[i]));
+    } else {
+      // Committed EMIs first (avoids default & penalties), then surplus by strategy.
+      const due = live.map(d => d.category === 'riba' ? Math.max(0, Math.min(paise(d.emi), d.bal) - (m === 0 ? (paidNow[d.id]||0) : 0)) : 0);
+      if (m === 0) result.short = sum(due, x => x) > money;
+      const parts = split(Math.min(money, sum(due, x => x)), due.map(x => ({ weight:x, cap:x })));
+      live.forEach((d,i) => give(d, parts[i]));
+      for (const d of ordered(live, strategy)) give(d, Math.min(money, d.bal));
+    }
+    result.months.push({ i:m, items: live.filter(d => pay.get(d.id)).map(d => ({ id:d.id, lender:d.lender, amount:pay.get(d.id)/100, after:d.bal/100 })) });
+    if (debts.every(d => d.bal <= 0)){ result.done = true; break; }
+    if (debts.some(d => d.bal > 1e15)) break;
+  }
+  result.interest /= 100;
+  return result;
+}
+
+const totals = () => {
+  const real = S.debts.filter(d => d.category !== 'fraud');
+  const remaining = sum(real, balOf), paid = sum(real, d => Math.min(paidOf(d), d.total)), total = sum(real, d => d.total);
+  return { remaining, paid, total, pct: total ? Math.min(100, Math.floor(paid/total*100)) : 0,
+    riba: sum(real.filter(d => d.category === 'riba'), balOf), qarz: sum(real.filter(d => d.category === 'qarz'), balOf),
+    fraud: sum(S.debts.filter(d => d.category === 'fraud'), balOf) };
+};
+function crisis(plan){
+  if (!activeDebts().length) return false;
+  return capacity() <= 0 || plan.short || !plan.done || plan.months.length > 60;
+}
+
+/* =====================================================================
+   4. PERSISTENCE (localStorage cache + Firestore)
+   ===================================================================== */
+const cacheKey = () => 'nijat.data.' + user.uid;
+function save(){
+  if (!user || !ready) return;
+  S.updatedAt = Date.now();
+  store.set(cacheKey(), JSON.stringify(S));
+  push();
+}
+function push(){
+  syncState = navigator.onLine ? 'saving' : 'offline';
+  // setDoc is queued by Firestore while offline and sent when back online.
+  fbStore.setDoc(fbStore.doc(db,'users',user.uid), JSON.parse(JSON.stringify(S))).catch(e => { console.warn(e); syncState = 'error'; render(); });
+}
+function startSync(){
+  const cached = store.get(cacheKey());
+  ready = false; S = blank();
+  if (cached){ try{ S = migrate(JSON.parse(cached)); ready = true }catch{} }
+  syncState = 'loading'; render();
+  unsub = fbStore.onSnapshot(fbStore.doc(db,'users',user.uid), { includeMetadataChanges:true }, snap => {
+    if (snap.exists()){
+      S = migrate(snap.data()); ready = true; store.set(cacheKey(), JSON.stringify(S));
+    } else if (!snap.metadata.fromCache){
+      // Server confirms there is no document yet: create it.
+      const first = !ready; ready = true;
+      if (first || S.updatedAt === 0) S.updatedAt = Date.now();
+      push();
+    }
+    syncState = snap.metadata.hasPendingWrites ? (navigator.onLine ? 'saving' : 'offline') : snap.metadata.fromCache ? 'offline' : 'synced';
+    if (!$('#view').contains(document.activeElement) || !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) render();
+  }, e => { console.warn(e); syncState = 'error'; render(); });
+}
+
+/* =====================================================================
+   5. CONTENT: duas, references, templates
+   ===================================================================== */
+const GUIDE = [
+ { t:['Dua for relief from debt & anxiety','क़र्ज़ और परेशानी से राहत की दुआ'], ref:'Sahih al-Bukhari 6369',
+   ar:'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ',
+   en:'O Allah, I seek refuge in You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from the heavy burden of debt and from being overpowered by people.',
+   hi:'ऐ अल्लाह! मैं तेरी पनाह माँगता हूँ फ़िक्र और ग़म से, बेबसी और सुस्ती से, बुज़दिली और कंजूसी से, क़र्ज़ के बोझ से और लोगों के दबाव से।' },
+ { t:['Dua for halal sufficiency & paying off debt','हलाल रोज़ी और क़र्ज़ अदायगी की दुआ'], ref:'Jami` at-Tirmidhi 3563 (Hasan)',
+   ar:'اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ',
+   en:'O Allah, make what You have made lawful enough for me, so I need not turn to the unlawful, and by Your grace free me from needing anyone besides You.',
+   hi:'ऐ अल्लाह! अपने हलाल को मेरे लिए काफ़ी कर दे ताकि हराम की ज़रूरत न रहे, और अपने फ़ज़्ल से मुझे अपने सिवा सबसे बेनियाज़ कर दे।' },
+ { t:['A sincere intention to repay','लौटाने की सच्ची नीयत'], ref:'Sahih al-Bukhari 2387',
+   ar:'مَنْ أَخَذَ أَمْوَالَ النَّاسِ يُرِيدُ أَدَاءَهَا أَدَّى اللَّهُ عَنْهُ، وَمَنْ أَخَذَ يُرِيدُ إِتْلاَفَهَا أَتْلَفَهُ اللَّهُ',
+   en:'Whoever takes people’s wealth intending to repay it, Allah will repay it on his behalf; and whoever takes it intending to waste it, Allah will ruin him.',
+   hi:'जो लोगों का माल लौटाने की नीयत से लेता है, अल्लाह उसकी तरफ़ से अदा करवा देता है; और जो उसे बर्बाद करने की नीयत से लेता है, अल्लाह उसे बर्बाद करता है।' },
+ { t:['Grace period (Muhlat)','मुहलत का उसूल'], ref:'Surah Al-Baqarah 2:280',
+   ar:'وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ',
+   en:'If the debtor is in difficulty, give him time until things become easier; and to forgive it as charity is better for you, if you only knew.',
+   hi:'अगर क़र्ज़दार तंगी में हो तो आसानी होने तक उसे मुहलत दो; और सदक़ा करके माफ़ कर देना तुम्हारे लिए बेहतर है, अगर तुम जानो।' },
+ { t:['Write your debts down','क़र्ज़ लिखकर रखें'], ref:'Surah Al-Baqarah 2:282 (opening part)',
+   ar:'يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ',
+   en:'You who believe, when you contract a debt for a fixed term, write it down.',
+   hi:'ऐ ईमान वालो! जब तुम एक तय मुद्दत के लिए क़र्ज़ का लेन-देन करो, तो उसे लिख लिया करो।' }
+];
+const guideCard = (g,extra='') => `<div class="card ${extra}"><h3>${esc(L(...g.t))}</h3><p class="arabic" lang="ar">${g.ar}</p>
+ ${lang==='hi'?`<p>${g.hi}</p><p class="muted" style="margin-top:6px">${g.en}</p>`:`<p>${g.en}</p><p class="muted" style="margin-top:6px">${g.hi}</p>`}<p class="ref">${g.ref}</p></div>`;
+
+const TEMPLATES = {
+  installment: { name:['Request instalments','किस्तों की गुज़ारिश'],
+    en:(n,a,m)=>`Assalamu Alaikum ${n},\n\nI have not forgotten what I owe you${a}, and I fully intend to repay it, In sha Allah. My situation is tight at present, so I cannot pay it all at once.\n\nWould you allow me to pay ${m} every month? If my income improves, I will pay more.\n\nJazakAllahu khair for your patience.`,
+    hi:(n,a,m)=>`Assalamu Alaikum ${n},\n\nAapka jo paisa mujh par baaki hai${a}, woh mujhe yaad hai aur In sha Allah main poora lautaunga. Abhi haalaat tang hain, isliye ek saath dena mumkin nahi.\n\nKya aap har mahine ${m} ki kist qubool karenge? Aamdani behtar hui to zyada dunga.\n\nAapke sabr ke liye JazakAllahu khair.` },
+  muhlat: { name:['Ask for grace (Muhlat)','मुहलत माँगें'],
+    en:(n,a)=>`Assalamu Alaikum ${n},\n\nI want to be honest with you instead of avoiding you. I owe you${a ? a : ' money'} and I intend to repay it, In sha Allah, but I am in real difficulty right now.\n\nCould you kindly give me some time? I will update you every month, even if nothing has changed.\n\nThe Qur'an (2:280) encourages giving time to one in difficulty. JazakAllahu khair.`,
+    hi:(n,a)=>`Assalamu Alaikum ${n},\n\nMain aapse chhupne ke bajaye sach batana chahta hoon. Aapka paisa${a} mujh par baaki hai aur In sha Allah main zaroor lautaunga, lekin abhi main sakht tangi mein hoon.\n\nMeherbani karke mujhe kuch muhlat de dijiye. Main har mahine aapko haal batata rahunga.\n\nQur'an (2:280) mein tang-dast ko muhlat dene ki targheeb hai. JazakAllahu khair.` },
+  settlement: { name:['Request interest waiver','ब्याज माफ़ी / सेटलमेंट'],
+    en:(n,a)=>`Respected ${n},\n\nRegarding my outstanding amount${a}: I am facing financial hardship and want to settle honestly. I request that you stop or waive further interest and penalties and let me repay the principal through an affordable plan.\n\nPlease send me a full statement and any offer in writing.\n\nThank you.`,
+    hi:(n,a)=>`Respected ${n},\n\nMere baaki amount${a} ke baare mein: main maali mushkil mein hoon aur imaandari se hisaab chukana chahta hoon. Meri guzarish hai ki aage ka interest aur penalty rok dein ya maaf karein, aur mujhe asal raqam aasaan kiston mein chukane dein.\n\nPoora statement aur jo bhi offer ho, likhit mein bhejiye.\n\nShukriya.` }
+};
+
+/* =====================================================================
+   6. VIEWS  (to add a module: add one entry to TABS)
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+const stat = (label,value) => `<div class="stat"><small>${label}</small><strong>${value}</strong></div>`;
+const bar = (label,value,pct,color='') => `<div class="row between"><span class="muted">${label}</span><b>${value}</b></div><div class="bar" role="progressbar" aria-label="${label}" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${Math.max(0,Math.min(100,pct))}%;${color?'background:'+color:''}"></i></div>`;
+const catName = c => ({ riba:L('Riba (interest)','रिबा (ब्याज)'), qarz:L('Qarz-e-Hasana','क़र्ज़-ए-हसना'), fraud:L('Fraud / Disputed','फ़्रॉड / विवादित') }[c]);
+const duration = n => n < 12 ? L(`${n} month${n===1?'':'s'}`, `${n} महीने`) : L(`${Math.floor(n/12)}y ${n%12}m (${n} months)`, `${Math.floor(n/12)} साल ${n%12} महीने`);
+const freeText = plan => !activeDebts().length ? (S.debts.length ? L('Alhamdulillah, debt-free','अल्हम्दुलिल्लाह, क़र्ज़ से आज़ाद') : '—')
+  : capacity() <= 0 ? L('See recovery roadmap','रिकवरी रोडमैप देखें') : !plan.done ? L('Not yet reachable','अभी मुमकिन नहीं') : monthName(plan.months.length-1);
+
+function viewDash(){
+  const t = totals(), plan = simulate(capacity(), S.profile.strategy), cap = capacity();
+  const day = Math.floor((Date.now() - new Date().getTimezoneOffset()*60000)/864e5);
+  const activeSum = t.riba + t.qarz;
+  return guideCard(GUIDE[day % GUIDE.length],'dua') +
+  (!hasProfile() ? `<div class="note">${L('Start here: add your income and essential expenses.','यहाँ से शुरू करें: अपनी आमदनी और ज़रूरी खर्च भरें।')} <button class="btn sm green" data-act="tab" data-id="plan">${L('Add income','आमदनी जोड़ें')}</button></div>` : '') +
+  (!S.debts.length ? `<div class="note">${L('Then list each debt, one by one. Writing it down is the first step.','फिर हर क़र्ज़ एक-एक करके लिखें। लिखना पहला क़दम है।')} <button class="btn sm green" data-act="debtForm">${L('Add a debt','क़र्ज़ जोड़ें')}</button></div>` : '') +
+  `<div class="grid">${stat(L('Total remaining debt','कुल बाक़ी क़र्ज़'),inr(t.remaining))}${stat(L('Total paid so far','अब तक अदा किया'),inr(t.paid))}
+   ${stat(L('Monthly safe surplus','महीने की सुरक्षित बचत'),inr(cap))}${stat(L('Debt-free countdown','क़र्ज़ से आज़ादी'), plan.done && plan.months.length ? duration(plan.months.length) : freeText(plan))}</div>
+  <div class="card"><h3>${L('Progress','प्रगति')}</h3>
+   ${bar(L('Overall paid off','कुल अदायगी'), t.pct+'%', t.pct)}
+   ${bar(catName('riba'), inr(t.riba), activeSum ? t.riba/activeSum*100 : 0, 'var(--red)')}
+   ${bar(catName('qarz'), inr(t.qarz), activeSum ? t.qarz/activeSum*100 : 0, 'var(--gold)')}
+   ${t.fraud ? `<p class="muted">${L('Disputed / fraud amount (kept separate):','विवादित / फ़्रॉड रक़म (अलग रखी गई):')} <b>${inr(t.fraud)}</b></p>` : ''}
+   <p class="muted">${L('Estimated debt-free date:','अनुमानित आज़ादी की तारीख़:')} <b>${freeText(plan)}</b></p></div>
+  ${crisis(plan) ? `<div class="note">${L('Things are tight right now. There is a way forward, one step at a time.','अभी हालात तंग हैं। रास्ता है, एक-एक क़दम से।')} <button class="btn sm" data-act="tab" data-id="plan">${L('Open recovery roadmap','रिकवरी रोडमैप खोलें')}</button></div>` : ''}`;
+}
+
+function viewDebts(){
+  const list = [...S.debts].sort((a,b) => (balOf(a)===0) - (balOf(b)===0) || balOf(b) - balOf(a));
+  return `<div class="row between" style="margin-bottom:12px"><h2 style="margin:0">${L('My Debts','मेरे क़र्ज़')}</h2><button class="btn green" data-act="debtForm">+ ${L('Add debt','क़र्ज़ जोड़ें')}</button></div>` +
+  (list.length ? list.map(d => { const bal = balOf(d), pct = d.total ? Math.min(100, paidOf(d)/d.total*100) : 0, hist = paymentsFor(d.id);
+    return `<div class="card"><div class="row between"><h3 style="margin:0">${esc(d.lender)}</h3><span class="badge ${d.category}">${catName(d.category)}</span></div>
+    <p class="muted">${L('Remaining','बाक़ी')} <b style="color:var(--navy);font-size:1.15rem">${inr(bal)}</b> · ${L('of','कुल')} ${inr(d.total)} · ${L('paid','अदा')} ${inr(paidOf(d))}</p>
+    ${bar(bal ? L('Paid off','अदायगी') : L('Cleared, Alhamdulillah','अदा हो गया, अल्हम्दुलिल्लाह'), Math.floor(pct)+'%', pct)}
+    <p class="muted">${L('Priority','प्राथमिकता')}: ${({high:L('High','ज़्यादा'),medium:L('Medium','मध्यम'),low:L('Low','कम')})[d.priority]}${d.category==='riba'?` · ${d.rate}% ${L('per year','सालाना')} · EMI ${inr(d.emi)}`:''}${d.needy?` · ${L('Lender is in need','देने वाला ज़रूरतमंद है')}`:''}</p>
+    ${d.notes?`<p class="muted">📝 ${esc(d.notes)}</p>`:''}
+    ${hist.length?`<details><summary class="muted">${L('Payment history','अदायगी का रिकॉर्ड')} (${hist.length})</summary>${[...hist].reverse().map(p=>`<div class="pay"><span>${p.date} · <b>${inr(p.amount)}</b> ${esc(p.note)}</span><button class="btn sm danger" data-act="delPay" data-id="${p.id}">${L('Remove','हटाएँ')}</button></div>`).join('')}</details>`:''}
+    <div class="row" style="margin-top:10px">${bal?`<button class="btn sm green" data-act="payForm" data-id="${d.id}">${L('Log payment','अदायगी दर्ज करें')}</button>`:''}
+    <button class="btn sm ghost" data-act="debtForm" data-id="${d.id}">${L('Edit','बदलें')}</button><button class="btn sm danger" data-act="delDebt" data-id="${d.id}">${L('Delete','मिटाएँ')}</button></div></div>` }).join('')
+  : `<div class="card"><p>${L('No debts added yet. Bank, loan app, friend, relative or supplier: add each one here.','अभी कोई क़र्ज़ नहीं जोड़ा। बैंक, लोन ऐप, दोस्त, रिश्तेदार या सप्लायर: सब यहाँ लिखें।')}</p></div>`);
+}
+
+const field = (id,label,value) => `<label for="${id}">${label}</label><input id="${id}" name="${id}" inputmode="decimal" autocomplete="off" value="${value||''}" placeholder="0">`;
+function incomeCard(){
+  const i = S.income, e = i.expenses;
+  return `<details class="card" ${hasProfile()?'':'open'}><summary><b>${L('Income & essential expenses (Nafaqah)','आमदनी और ज़रूरी खर्च (नफ़क़ा)')}</b><br><span class="muted">${L('Repayment capacity','अदायगी की गुंजाइश')}: ${inr(capacity())} = ${inr(baseIncome())} − ${inr(expensesTotal())}</span></summary>
+  <form id="incomeForm"><label for="mode">${L('Income type','आमदनी का तरीक़ा')}</label><select id="mode" name="mode">
+   <option value="fixed" ${i.mode==='fixed'?'selected':''}>${L('Fixed monthly salary','तय महीने की तनख़्वाह')}</option>
+   <option value="variable" ${i.mode==='variable'?'selected':''}>${L('Variable / business / freelance','कारोबार / फ़्रीलांस (घटती-बढ़ती)')}</option></select>
+  <div data-mode="fixed" ${i.mode==='fixed'?'':'hidden'}>${field('fixed',L('Monthly net income (₹)','महीने की हाथ में आमदनी (₹)'),i.fixed)}</div>
+  <div data-mode="variable" ${i.mode==='variable'?'':'hidden'}>${field('min',L('Minimum expected monthly income (₹)','कम से कम महीने की आमदनी (₹)'),i.min)}${field('avg',L('Average monthly income (₹)','औसत महीने की आमदनी (₹)'),i.avg)}
+   <p class="muted">${L('The plan uses the minimum, so slow months do not push you into default.','प्लान कम से कम आमदनी पर बनता है, ताकि मंदे महीने में चूक न हो।')}</p></div>
+  ${field('rent',L('Rent / housing','किराया / घर'),e.rent)}${field('grocery',L('Basic groceries','राशन'),e.grocery)}${field('utilities',L('Utilities, phone, transport','बिजली, पानी, फ़ोन, आना-जाना'),e.utilities)}
+  ${field('family',L('Family, medical & school','परिवार, इलाज, पढ़ाई'),e.family)}${field('other',L('Other essentials','अन्य ज़रूरी खर्च'),e.other)}
+  <button class="btn green" style="margin-top:14px;width:100%">${L('Save','सेव करें')}</button></form></details>`;
+}
+
+function roadmap(){
+  const h = S.profile.hardship;
+  const step = (k,title,body) => `<div class="card"><label class="check"><input type="checkbox" data-step="${k}" ${h.steps[k]?'checked':''}><span><b>${title}</b></span></label><div class="muted">${body}</div></div>`;
+  const tracker = (key,ph,valLabel) => `<div style="margin-top:8px">${h[key].map(a=>`<div class="pay"><label class="check" style="margin:0"><input type="checkbox" data-item="${key}" data-id="${a.id}" ${a.done?'checked':''}><span>${esc(a.name)} · <b>${inr(a.value)}</b></span></label><button class="btn sm danger" data-act="delItem" data-id="${a.id}" data-key="${key}" aria-label="Remove">✕</button></div>`).join('')}
+   <form class="row" data-add="${key}" style="flex-wrap:nowrap;margin-top:6px"><input name="name" placeholder="${ph}" aria-label="${ph}" required maxlength="80"><input name="value" placeholder="${valLabel}" aria-label="${valLabel}" inputmode="decimal" style="width:95px"><button class="btn sm">+</button></form>
+   <p>${L('Ticked so far','अब तक टिक किया')}: <b>${inr(sum(h[key].filter(a=>a.done),a=>a.value))}</b></p></div>`;
+  return `<h2>${L('Hardship Recovery Roadmap','तंगी से निकलने का रास्ता')}</h2>
+  <div class="note good">${L('Hardship is not a failure of your worth. Be honest, take one step today, and ask for help without shame.','तंगी आपकी क़ीमत कम नहीं करती। सच बोलें, आज एक क़दम उठाएँ, और मदद माँगने में शर्म न करें।')}</div>
+  ${step('freeze',L('1. No new interest loan to pay an old one','1. पुराना क़र्ज़ चुकाने के लिए नया ब्याज वाला लोन नहीं'),L('Stop new loan apps, card cash-outs and money lenders. Riba to pay Riba only deepens the hole.','नए लोन ऐप, कार्ड से कैश और साहूकार बंद। रिबा से रिबा चुकाना गड्ढा और गहरा करता है।'))}
+  ${step('assets',L('2. Asset audit','2. सामान का जायज़ा'),L('List things you can do without (spare phone, jewellery, vehicle, unused stock). Use the money on the costliest interest loan first.','जिन चीज़ों के बिना काम चल सकता है (दूसरा फ़ोन, गहने, गाड़ी, पड़ा स्टॉक) लिखें। पैसा सबसे महँगे ब्याज वाले लोन में लगाएँ।') + tracker('assets',L('Item','चीज़'),'₹'))}
+  ${step('muhlat',L('3. Ask for Muhlat with full honesty','3. पूरी सच्चाई से मुहलत माँगें'),L('Surah Al-Baqarah 2:280 calls for respite for a debtor in difficulty. Tell lenders before they chase you. Use the message templates below.','सूरह अल-बक़रा 2:280 तंग-दस्त को मुहलत देने को कहती है। पीछा होने से पहले ख़ुद बताएँ। नीचे के मैसेज इस्तेमाल करें।'))}
+  ${step('zakat',L('4. Check Zakat eligibility (Al-Gharimin)','4. ज़कात की पात्रता जाँचें (अल-ग़ारिमीन)'),L('Those weighed down by lawful debt are among the Zakat recipients (Surah At-Tawbah 9:60). Speak to a trusted scholar, your Masjid committee or a Bait-ul-Mal. Carry your debt list and proofs.','जायज़ क़र्ज़ में दबे लोग ज़कात के हक़दारों में हैं (सूरह अत-तौबा 9:60)। भरोसेमंद आलिम, मस्जिद कमेटी या बैतुल-माल से मिलें। क़र्ज़ की लिस्ट और सबूत साथ ले जाएँ।'))}
+  ${step('income',L('5. Earn a little more, trim Israf','5. थोड़ी और कमाई, इसराफ़ कम'),L('Add each side income or monthly saving, and tick it when it starts.','हर अतिरिक्त कमाई या महीने की बचत जोड़ें, शुरू होने पर टिक करें।') + tracker('cuts',L('Side income / cut','कमाई / बचत'),'₹'))}
+  <div class="note">${L('Fraud victim? Call the cyber fraud helpline <b>1930</b> or file at cybercrime.gov.in quickly, keep all proofs, and get legal advice before paying a disputed amount. Harassed by a lender? Complain to the lender in writing, then RBI (cms.rbi.org.in) or the police.','फ़्रॉड हुआ है? तुरंत साइबर हेल्पलाइन <b>1930</b> पर कॉल करें या cybercrime.gov.in पर शिकायत करें, सबूत रखें, और विवादित रक़म देने से पहले क़ानूनी सलाह लें। लेनदार परेशान करे तो पहले लिखित शिकायत, फिर RBI (cms.rbi.org.in) या पुलिस।')}<br><br>
+  ${L('Feeling unable to cope? You matter more than any debt. Tele-MANAS offers free support on <b>14416</b>.','बहुत घबराहट या मायूसी है? आपकी जान हर क़र्ज़ से क़ीमती है। Tele-MANAS पर मुफ़्त मदद: <b>14416</b>।')}</div>`;
+}
+
+function templatesCard(){
+  const list = S.debts.filter(d => balOf(d) > 0);
+  if (!list.some(d => d.id === tplLender)) tplLender = list[0]?.id || '';
+  const tl = tplLang || (lang === 'hi' ? 'hi' : 'en');
+  const opt = (v,label,cur) => `<option value="${v}" ${v===cur?'selected':''}>${label}</option>`;
+  return `<div class="card"><h3>${L('Polite message to a lender','लेनदार को नरम मैसेज')}</h3>
+  <label for="tplType">${L('Purpose','मक़सद')}</label><select id="tplType">${Object.entries(TEMPLATES).map(([k,v])=>opt(k,L(...v.name),tplType)).join('')}</select>
+  <label for="tplLender">${L('Lender','किसके लिए')}</label><select id="tplLender">${list.length?list.map(d=>opt(d.id,esc(d.lender),tplLender)).join(''):opt('',L('(add a debt first)','(पहले क़र्ज़ जोड़ें)'),'')}</select>
+  <label for="tplLang">${L('Message language','मैसेज की भाषा')}</label><select id="tplLang">${opt('en','English',tl)}${opt('hi','Hinglish',tl)}</select>
+  <label for="tplText">${L('Message (edit before sending)','मैसेज (भेजने से पहले बदल सकते हैं)')}</label><textarea id="tplText" rows="10">${esc(message())}</textarea>
+  <div class="row" style="margin-top:10px"><button class="btn" data-act="copy">${L('Copy','कॉपी')}</button><button class="btn green" data-act="whatsapp">WhatsApp</button></div></div>`;
+}
+function message(){
+  const d = S.debts.find(x => x.id === tplLender), tl = tplLang || (lang === 'hi' ? 'hi' : 'en');
+  const plan = simulate(capacity(), S.profile.strategy);
+  const share = plan.months.slice(0,2).flatMap(m => m.items).find(x => x.id === tplLender)?.amount;
+  const monthly = share ? inr(Math.floor(share)) : (tl === 'hi' ? '₹____' : '₹____');
+  return TEMPLATES[tplType][tl](d ? d.lender : '____', d ? ` (${inr(balOf(d))})` : '', monthly);
+}
+
+function viewPlan(){
+  const cap = capacity(), st = S.profile.strategy, plan = simulate(cap, st), inCrisis = crisis(plan);
+  let out = `<h2>${L('My Plan','मेरा प्लान')}</h2>` + incomeCard();
+  if (!hasProfile()) return out + `<div class="note">${L('Save your income and expenses to build the plan.','प्लान बनाने के लिए आमदनी और खर्च सेव करें।')}</div>`;
+  if (!activeDebts().length) return out + `<div class="note good">${S.debts.some(d=>d.category!=='fraud') ? L('Alhamdulillah! All active debts are cleared.','अल्हम्दुलिल्लाह! सारे चालू क़र्ज़ अदा हो गए।') : L('Add a debt in “My Debts” to see your plan.','प्लान देखने के लिए “मेरे क़र्ज़” में क़र्ज़ जोड़ें।')}</div>` + templatesCard();
+  if (inCrisis){
+    if (cap <= 0) out += `<div class="note">${L(`Essential expenses are ${cap < 0 ? inr(-cap)+' more than' : 'equal to'} your safe income, so there is nothing to split yet. Follow the steps below. Do not cut food or medicine to pay a lender.`, `ज़रूरी खर्च आपकी सुरक्षित आमदनी ${cap < 0 ? 'से '+inr(-cap)+' ज़्यादा' : 'के बराबर'} हैं, इसलिए अभी बाँटने को कुछ नहीं। नीचे के क़दम अपनाएँ। लेनदार को देने के लिए खाना या दवा न काटें।`)}</div>`;
+    out += roadmap();
+  }
+  if (cap > 0){
+    const names = { islamic:L('Islamic Priority ★','इस्लामी तरजीह ★'), snowball:L('Quick-Win Snowball','छोटे क़र्ज़ पहले'), proportional:L('Sabko Thoda-Thoda','सबको थोड़ा-थोड़ा') };
+    const desc = { islamic:L('Pays running EMIs, then clears Riba (highest rate first), then urgent or needy Qarz-e-Hasana, then the rest.','चालू EMI के बाद पहले रिबा (सबसे ऊँचा रेट पहले), फिर ज़रूरी या ज़रूरतमंद का क़र्ज़, फिर बाक़ी।'),
+      snowball:L('Pays running EMIs, then the smallest balance first, for quick relief.','चालू EMI के बाद सबसे छोटा क़र्ज़ पहले, ताकि जल्दी राहत मिले।'),
+      proportional:L('Shares the surplus among all lenders in proportion to what each is owed.','बचत सब लेनदारों में उनके बक़ाया के हिसाब से बाँटी जाती है।') };
+    out += `<div class="seg">${Object.keys(names).map(k=>`<button class="${k===st?'on':''}" data-act="strategy" data-id="${k}" aria-pressed="${k===st}">${names[k]}</button>`).join('')}</div><p class="muted" style="margin-bottom:12px">${desc[st]}</p>`;
+    if (plan.short) out += `<div class="note">${st==='proportional' ? L('Some shares are below the EMI. Get the lender’s written agreement first, or penalties may apply.','कुछ हिस्से EMI से कम हैं। पहले लेनदार की लिखित रज़ामंदी लें, वरना पेनल्टी लग सकती है।') : L('Your surplus is less than this month’s EMIs. Ask those lenders to restructure.','इस महीने की EMI आपकी बचत से ज़्यादा है। लेनदारों से किस्त घटवाने की बात करें।')}</div>`;
+    if (plan.done){
+      out += `<div class="grid">${stat(L('Debt-free date','आज़ादी की तारीख़'),monthName(plan.months.length-1))}${stat(L('Time remaining','बाक़ी समय'),duration(plan.months.length))}${stat(L('Monthly amount','महीने की रक़म'),inr(cap))}${stat(L('Estimated future interest','आगे का अनुमानित ब्याज'),inr(plan.interest))}</div>`;
+      const av = S.income.avg - expensesTotal();
+      if (S.income.mode === 'variable' && av > cap){ const fast = simulate(av, st); if (fast.done) out += `<div class="note good">${L(`In average months you can pay ${inr(av)}. At that pace you finish in <b>${duration(fast.months.length)}</b>, about ${plan.months.length - fast.months.length} months sooner. Pay the extra whenever a good month comes.`, `औसत महीनों में आप ${inr(av)} दे सकते हैं। उस रफ़्तार से <b>${duration(fast.months.length)}</b> में फ़ारिग़, क़रीब ${plan.months.length - fast.months.length} महीने पहले। अच्छा महीना आए तो अतिरिक्त अदा करें।`)}</div>`; }
+    } else out += `<div class="note">${L('At this amount, interest grows as fast as or faster than payments. Negotiate the interest, raise income, or seek help (see roadmap).','इस रक़म पर ब्याज अदायगी के बराबर या तेज़ बढ़ रहा है। ब्याज पर बात करें, आमदनी बढ़ाएँ या मदद लें (रोडमैप देखें)।')}</div>`;
+    out += `<h3>${L('Month-by-month action plan','हर महीने का काम')}</h3>` + plan.months.slice(0,showMonths).map(m => `<div class="card"><b>${monthName(m.i)}</b>${
+      m.items.length ? m.items.map(x => `<div class="pay"><span>${L('Pay','दें')} <b>${esc(x.lender)}</b><br><span style="font-size:1.1rem;font-weight:800">${inr(x.amount)}</span> <span class="muted">· ${x.after ? L('left after','बाद में बाक़ी')+' '+inr(x.after) : L('clears it ✓','पूरा अदा ✓')}</span></span>${m.i===0?`<button class="btn sm green" data-act="quickPay" data-id="${x.id}" data-amt="${x.amount}">${L('Record payment','अदा किया')}</button>`:''}</div>`).join('')
+      : `<p class="muted">${L('This month’s amount is already paid. JazakAllahu khair.','इस महीने की रक़म अदा हो चुकी। जज़ाकल्लाह ख़ैर।')}</p>`}</div>`).join('') +
+      (plan.months.length > showMonths ? `<button class="btn ghost" style="width:100%;margin-bottom:14px" data-act="more">${L('Show more months','और महीने दिखाएँ')} (${plan.months.length - showMonths})</button>` : '') +
+      `<p class="muted" style="margin-bottom:14px">${L('This is an estimate using monthly interest on the balance. Match it with your lender’s statement, and edit the debt if the lender adds charges.','यह अनुमान है, ब्याज हर महीने बक़ाया पर गिना गया है। लेनदार के स्टेटमेंट से मिलाएँ और चार्ज जुड़े तो क़र्ज़ में बदलाव करें।')}</p>`;
+  }
+  return out + templatesCard();
+}
+
+function viewGuide(){
+  const rules = [
+    L('Do not pay off Riba by taking more Riba.','रिबा चुकाने के लिए और रिबा न लें।'),
+    L('Avoid Israf (wasteful spending) while you owe others.','क़र्ज़ रहते इसराफ़ (फ़िज़ूलख़र्ची) से बचें।'),
+    L('Speak honestly with lenders. Do not hide or switch off your phone.','लेनदारों से सच बात करें। छुपें नहीं, फ़ोन बंद न करें।'),
+    L('Give even a small Sadaqah for Barakah, without cutting what you owe or your family’s needs.','बरकत के लिए थोड़ा ही सही सदक़ा दें, मगर क़र्ज़ या घर की ज़रूरत काटकर नहीं।')];
+  return `<h2>${L('Islamic Guidance & Duas','इस्लामी रहनुमाई और दुआएँ')}</h2>` + GUIDE.map(g => guideCard(g)).join('') +
+  `<div class="card"><h3>${L('Practical rules','अमली उसूल')}</h3><ul>${rules.map(r=>`<li>${r}</li>`).join('')}</ul></div>
+  <div class="note">${L('Meanings are simplified renderings, not an official translation. This app is a planning aid, not a fatwa or legal or financial advice. For your own case, ask a qualified scholar and, where needed, a lawyer.','तर्जुमा आसान भाषा में मफ़हूम है, आधिकारिक अनुवाद नहीं। यह ऐप प्लान बनाने में मदद है, फ़तवा या क़ानूनी/माली सलाह नहीं। अपने मामले में आलिम और ज़रूरत हो तो वकील से पूछें।')}</div>`;
+}
+
+function viewSync(){
+  const status = { loading:L('Connecting…','जुड़ रहा है…'), saving:L('Saving to cloud…','क्लाउड में सेव हो रहा है…'), synced:L('All changes synced ✓','सब सिंक हो गया ✓'),
+    offline:L('Offline: saved on this device, will sync later','ऑफ़लाइन: इस फ़ोन में सेव, बाद में सिंक होगा'), error:L('Sync problem: check Firestore rules and internet','सिंक में दिक़्क़त: Firestore rules और इंटरनेट जाँचें') }[syncState];
+  return `<h2>${L('Backup & Sync','बैकअप और सिंक')}</h2>
+  <div class="card"><h3>${esc(user.displayName || '')}</h3><p class="muted">${esc(user.email || '')}</p><p role="status"><b>${status}</b></p></div>
+  <div class="card"><h3>${L('Your backup file','आपकी बैकअप फ़ाइल')}</h3><p class="muted">${L('The file holds your financial details. Keep it private.','फ़ाइल में आपकी माली जानकारी है। इसे निजी रखें।')}</p>
+  <div class="row" style="margin-top:10px"><button class="btn green" data-act="export">${L('Export Data (.json)','डेटा निकालें (.json)')}</button><button class="btn ghost" data-act="import">${L('Import Data (.json)','डेटा वापस लाएँ (.json)')}</button></div>
+  <input type="file" id="file" accept=".json,application/json" hidden></div>
+  <div class="card"><h3>${L('Account & app','अकाउंट और ऐप')}</h3><div class="row"><button class="btn ghost" data-act="install">${L('Install app','ऐप इंस्टॉल करें')}</button><button class="btn danger" data-act="logout">${L('Logout','लॉग आउट')}</button></div></div>`;
+}
+
+const TABS = [
+  { id:'dash', icon:'◧', name:['Dashboard','डैशबोर्ड'], view:viewDash },
+  { id:'debts', icon:'☰', name:['My Debts','मेरे क़र्ज़'], view:viewDebts },
+  { id:'plan', icon:'➶', name:['My Plan','मेरा प्लान'], view:viewPlan },
+  { id:'guide', icon:'☪', name:['Guidance','रहनुमाई'], view:viewGuide },
+  { id:'sync', icon:'⇅', name:['Backup/Sync','बैकअप'], view:viewSync }
+];
+
+function render(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-act=lang]').forEach(b => b.textContent = lang === 'en' ? 'हिन्दी' : 'English');
+  document.querySelectorAll('[data-install]').forEach(b => { b.textContent = L('Install','इंस्टॉल'); b.hidden = !installEvt; });
+  $('#tagline').textContent = L('A calm, honest path to becoming debt-free.','क़र्ज़ से आज़ादी का सुकून भरा, सच्चा रास्ता।');
+  $('#loginBtn').textContent = L('Continue with Google','Google से जारी रखें');
+  $('#gate').hidden = !!user; $('#app').hidden = !user;
+  if (!user) return;
+  $('#logoutBtn').textContent = L('Logout','लॉग आउट');
+  const initial = esc((user.displayName || user.email || '?')[0].toUpperCase());
+  $('#userBox').innerHTML = (user.photoURL ? `<img class="avatar" src="${esc(user.photoURL)}" alt="" referrerpolicy="no-referrer">` : `<span class="avatar">${initial}</span>`) + `<span class="uname">${esc(user.displayName || user.email || '')}</span>`;
+  $('#nav').innerHTML = TABS.map(t => `<button class="${t.id===tab?'on':''}" data-act="tab" data-id="${t.id}" ${t.id===tab?'aria-current="page"':''}><b aria-hidden="true">${t.icon}</b>${L(...t.name)}</button>`).join('');
+  $('#view').innerHTML = ready ? TABS.find(t => t.id === tab).view()
+    : `<div class="card"><p>${L('Loading your data. The first load needs an internet connection.','आपका डेटा आ रहा है। पहली बार इंटरनेट ज़रूरी है।')}</p>${syncState==='error'?`<p class="note" style="margin-top:10px">${L('Could not read the database. Check Firestore setup and rules (README).','डेटाबेस नहीं पढ़ा जा सका। Firestore सेटअप और rules देखें (README)।')}</p>`:''}</div>`;
+}
+
+/* =====================================================================
+   7. MODALS, TOAST, PAYMENTS
+   ===================================================================== */
+const modal = $('#modal');
+const openModal = html => { modal.innerHTML = html; modal.showModal(); };
+let toastTimer, undoFn = null;
+function toast(msg, undo){
+  const t = $('#toast'); undoFn = undo || null;
+  t.innerHTML = `<span>${esc(msg)}</span>${undo?`<button data-act="undo">${L('Undo','वापस लें')}</button>`:''}`;
+  t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => t.hidden = true, undo ? 8000 : 3500);
+}
+let confirmFn = null;
+function ask(msg, fn){
+  confirmFn = fn;
+  openModal(`<p>${esc(msg)}</p><div class="row" style="margin-top:14px;justify-content:flex-end"><button class="btn ghost" data-act="close">${L('Cancel','रद्द')}</button><button class="btn" data-act="yes">${L('Yes, continue','हाँ')}</button></div>`);
+}
+function celebrate(){
+  const colors = ['#10B981','#C9A66B','#0B1F3A'];
+  for (let i=0;i<60;i++){ const c = document.createElement('i'); c.className='confetti';
+    c.style.cssText = `left:${Math.random()*100}vw;background:${colors[i%3]};animation-delay:${Math.random()*.8}s`;
+    document.body.append(c); setTimeout(() => c.remove(), 3600); }
+}
+function recordPayment(debtId, amount, date = today(), note = ''){
+  const d = S.debts.find(x => x.id === debtId); if (!d) return;
+  const before = balOf(d), pctBefore = totals().pct;
+  amount = Math.min(num(amount), before); if (!amount) return toast(L('Enter a valid amount.','सही रक़म लिखें।'));
+  const p = { id:uid(), debtId, amount, date, note };
+  S.payments.push(p); save(); render();
+  const pct = totals().pct, mile = [100,75,50,25].find(x => pctBefore < x && pct >= x);
+  let msg = L(`${inr(amount)} recorded.`,`${inr(amount)} दर्ज हुआ।`);
+  if (balOf(d) === 0){ msg = L(`Alhamdulillah! ${d.lender} is fully paid.`,`अल्हम्दुलिल्लाह! ${d.lender} का पूरा अदा हो गया।`); celebrate(); }
+  else if (mile){ msg = L(`Milestone: ${mile}% of your debt is paid!`,`कामयाबी: ${mile}% क़र्ज़ अदा हो गया!`); celebrate(); }
+  toast(msg, () => { S.payments = S.payments.filter(x => x.id !== p.id); save(); render(); });
+}
+
+function debtForm(id){
+  const d = S.debts.find(x => x.id === id) || { category:'qarz', priority:'medium' };
+  const opt = (v,label,cur) => `<option value="${v}" ${v===cur?'selected':''}>${label}</option>`;
+  openModal(`<h3>${id ? L('Edit debt','क़र्ज़ बदलें') : L('Add a debt','नया क़र्ज़')}</h3><form id="debtForm" data-id="${id||''}">
+  <label for="lender">${L('Lender name','किसका क़र्ज़ है')}</label><input id="lender" name="lender" required maxlength="80" value="${esc(d.lender)}" placeholder="${L('Bank, loan app, friend, supplier…','बैंक, लोन ऐप, दोस्त, सप्लायर…')}">
+  <label for="category">${L('Category','क़िस्म')}</label><select id="category" name="category">${['qarz','riba','fraud'].map(c=>opt(c,catName(c),d.category)).join('')}</select>
+  <div data-riba ${d.category==='riba'?'':'hidden'}>${field('rate',L('Interest rate (% per year)','ब्याज दर (% सालाना)'),d.rate)}<p class="muted">${L('Monthly rate? Multiply by 12.','महीने का रेट है तो 12 से गुणा करें।')}</p>${field('emi',L('Current EMI (₹ per month)','मौजूदा EMI (₹ महीना)'),d.emi)}</div>
+  ${field('total',L('Total debt amount (₹)','कुल क़र्ज़ (₹)'),d.total)}${field('paidBefore',L('Already paid before adding here (₹)','यहाँ जोड़ने से पहले अदा (₹)'),d.paidBefore)}
+  <p class="muted" id="remaining"></p>
+  <label for="priority">${L('Priority / urgency','कितना ज़रूरी')}</label><select id="priority" name="priority">${opt('high',L('High','ज़्यादा'),d.priority)}${opt('medium',L('Medium','मध्यम'),d.priority)}${opt('low',L('Low','कम'),d.priority)}</select>
+  <label class="check"><input type="checkbox" name="needy" ${d.needy?'checked':''}><span>${L('This lender is in need of the money','देने वाले को पैसे की ज़रूरत है')}</span></label>
+  <label for="notes">${L('Notes','नोट')}</label><textarea id="notes" name="notes" rows="2" maxlength="500">${esc(d.notes)}</textarea>
+  <div class="row" style="margin-top:14px;justify-content:flex-end"><button type="button" class="btn ghost" data-act="close">${L('Cancel','रद्द')}</button><button class="btn green">${L('Save','सेव')}</button></div></form>`);
+  remainingPreview();
+}
+function remainingPreview(){
+  const f = $('#debtForm'); if (!f) return;
+  const paid = num(f.paidBefore.value) + sum(paymentsFor(f.dataset.id), p => p.amount);
+  $('#remaining').textContent = `${L('Remaining balance','बाक़ी रक़म')}: ${inr(Math.max(0, num(f.total.value) - paid))}`;
+}
+function payForm(id){
+  const d = S.debts.find(x => x.id === id);
+  openModal(`<h3>${L('Log a payment','अदायगी दर्ज करें')}: ${esc(d.lender)}</h3><p class="muted">${L('Remaining','बाक़ी')}: ${inr(balOf(d))}</p><form id="payForm" data-id="${id}">
+  ${field('amount',L('Amount (₹)','रक़म (₹)'),'')}<button type="button" class="btn sm ghost" data-act="full" data-amt="${balOf(d)}" style="margin-top:6px">${L('Pay in full','पूरी रक़म')}</button>
+  <label for="date">${L('Date','तारीख़')}</label><input type="date" id="date" name="date" value="${today()}" max="${today()}" required>
+  <label for="note">${L('Note (optional)','नोट (मर्ज़ी)')}</label><input id="note" name="note" maxlength="120">
+  <div class="row" style="margin-top:14px;justify-content:flex-end"><button type="button" class="btn ghost" data-act="close">${L('Cancel','रद्द')}</button><button class="btn green">${L('Save payment','सेव करें')}</button></div></form>`);
+}
+
+/* =====================================================================
+   8. EVENTS
+   ===================================================================== */
+const ACTIONS = {
+  login, logout: () => ask(L('Log out of Nijat?','लॉग आउट करें?'), () => fbAuth.signOut(auth)),
+  lang: () => { lang = lang === 'en' ? 'hi' : 'en'; tplLang = null; store.set('nijat.lang',lang); render(); },
+  tab: el => { tab = el.dataset.id; showMonths = 12; render(); scrollTo(0,0); },
+  install: async () => {
+    if (installEvt){ installEvt.prompt(); await installEvt.userChoice; installEvt = null; render(); }
+    else toast(L('Use the browser menu → “Add to Home screen”. On iPhone: Share → Add to Home Screen.','ब्राउज़र मेन्यू → “Add to Home screen”। iPhone में: Share → Add to Home Screen।'));
+  },
+  debtForm: el => debtForm(el.dataset.id),
+  payForm: el => payForm(el.dataset.id),
+  full: el => { $('#amount').value = el.dataset.amt; },
+  quickPay: el => recordPayment(el.dataset.id, +el.dataset.amt),
+  delDebt: el => ask(L('Delete this debt and its payment history?','यह क़र्ज़ और इसका रिकॉर्ड मिटाएँ?'), () => { const id = el.dataset.id; S.debts = S.debts.filter(d => d.id !== id); S.payments = S.payments.filter(p => p.debtId !== id); save(); render(); }),
+  delPay: el => ask(L('Remove this payment?','यह अदायगी हटाएँ?'), () => { S.payments = S.payments.filter(p => p.id !== el.dataset.id); save(); render(); }),
+  delItem: el => { const k = el.dataset.key; S.profile.hardship[k] = S.profile.hardship[k].filter(a => a.id !== el.dataset.id); save(); render(); },
+  strategy: el => { S.profile.strategy = el.dataset.id; showMonths = 12; save(); render(); },
+  more: () => { showMonths += 24; render(); },
+  close: () => modal.close(),
+  yes: () => { modal.close(); confirmFn?.(); confirmFn = null; },
+  undo: () => { $('#toast').hidden = true; undoFn?.(); },
+  copy: async () => {
+    const t = $('#tplText');
+    try{ await navigator.clipboard.writeText(t.value) }catch{ t.select(); document.execCommand('copy') }
+    toast(L('Copied','कॉपी हो गया'));
+  },
+  whatsapp: () => window.open('https://wa.me/?text=' + encodeURIComponent($('#tplText').value), '_blank', 'noopener'),
+  export: () => {
+    const a = document.createElement('a'), url = URL.createObjectURL(new Blob([JSON.stringify(S,null,2)], {type:'application/json'}));
+    a.href = url; a.download = `nijat-backup-${today()}.json`; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+  },
+  import: () => $('#file').click()
+};
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act]');
+  if (el) ACTIONS[el.dataset.act]?.(el);
+});
+document.addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, v = Object.fromEntries(new FormData(f));
+  if (f.id === 'incomeForm'){
+    const expenses = {}; for (const k in S.income.expenses) expenses[k] = num(v[k]);
+    S.income = { ...S.income, mode:v.mode, fixed:num(v.fixed), min:num(v.min), avg:num(v.avg), expenses };
+    save(); render(); toast(L('Saved','सेव हो गया'));
+  } else if (f.id === 'debtForm'){
+    if (!v.lender.trim()) return toast(L('Enter the lender’s name.','लेनदार का नाम लिखें।'));
+    if (!num(v.total)) return toast(L('Enter the total debt amount.','कुल क़र्ज़ की रक़म लिखें।'));
+    const id = f.dataset.id || uid(), old = S.debts.find(d => d.id === id);
+    const riba = v.category === 'riba';
+    const d = { ...old, id, lender:v.lender.trim(), category:v.category, total:num(v.total), paidBefore:num(v.paidBefore),
+      rate: riba ? Math.min(num(v.rate),200) : 0, emi: riba ? num(v.emi) : 0, priority:v.priority, needy:!!v.needy, notes:v.notes.trim() };
+    if (old) Object.assign(old, d); else S.debts.push(d);
+    modal.close(); save(); render();
+  } else if (f.id === 'payForm'){
+    if (!num(v.amount)) return toast(L('Enter a valid amount.','सही रक़म लिखें।'));
+    modal.close(); recordPayment(f.dataset.id, v.amount, v.date, v.note.trim());
+  } else if (f.dataset.add){
+    S.profile.hardship[f.dataset.add].push({ id:uid(), name:v.name.trim(), value:num(v.value), done:false }); save(); render();
+  }
+});
+document.addEventListener('input', e => { if (e.target.closest('#debtForm')) remainingPreview(); });
+document.addEventListener('change', async e => {
+  const t = e.target;
+  if (t.id === 'category') document.querySelector('[data-riba]').hidden = t.value !== 'riba';
+  else if (t.id === 'mode') document.querySelectorAll('[data-mode]').forEach(d => d.hidden = d.dataset.mode !== t.value);
+  else if (t.dataset.step){ S.profile.hardship.steps[t.dataset.step] = t.checked; save(); }
+  else if (t.dataset.item){ const a = S.profile.hardship[t.dataset.item].find(x => x.id === t.dataset.id); if (a){ a.done = t.checked; save(); render(); } }
+  else if (['tplType','tplLender','tplLang'].includes(t.id)){
+    if (t.id === 'tplType') tplType = t.value; else if (t.id === 'tplLender') tplLender = t.value; else tplLang = t.value;
+    $('#tplText').value = message();
+  } else if (t.id === 'file' && t.files[0]){
+    const file = t.files[0]; t.value = '';
+    try{
+      if (file.size > 900000) throw new Error('too big');
+      const raw = JSON.parse(await file.text());
+      if (!raw || typeof raw.version !== 'string' || !raw.version.startsWith('1.') || !Array.isArray(raw.debts) || !Array.isArray(raw.payments)) throw new Error('not a Nijat backup');
+      const data = migrate(raw);
+      ask(L(`Replace your current data with this backup (${data.debts.length} debts)?`,`मौजूदा डेटा की जगह यह बैकअप (${data.debts.length} क़र्ज़) लाएँ?`), () => { S = data; save(); render(); toast(L('Backup restored','बैकअप वापस आ गया')); });
+    }catch{ toast(L('This is not a valid Nijat backup file.','यह सही Nijat बैकअप फ़ाइल नहीं है।')); }
+  }
+});
+
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; render(); });
+addEventListener('appinstalled', () => { installEvt = null; render(); });
+addEventListener('online', () => render());
+
+/* =====================================================================
+   9. AUTH (Google only) & BOOT
+   ===================================================================== */
+const loginMsg = m => $('#loginMsg').textContent = m;
+const authError = e => ({
+  'auth/unauthorized-domain': L('This website is not in Firebase “Authorized domains” yet (see README).','यह वेबसाइट Firebase के “Authorized domains” में नहीं है (README देखें)।'),
+  'auth/operation-not-allowed': L('Enable Google sign-in in Firebase Authentication.','Firebase Authentication में Google sign-in चालू करें।'),
+  'auth/network-request-failed': L('No internet. Please try again.','इंटरनेट नहीं है। दोबारा कोशिश करें।'),
+  'auth/popup-closed-by-user': L('Sign-in was closed. Tap to try again.','साइन-इन बंद हो गया। दोबारा दबाएँ।')
+}[e.code] || L('Sign-in failed: ','साइन-इन नहीं हुआ: ') + (e.code || e.message));
+
+async function login(){
+  if (!auth) return;
+  loginMsg('');
+  const provider = new fbAuth.GoogleAuthProvider();
+  provider.setCustomParameters({ prompt:'select_account' });
+  try{ await fbAuth.signInWithPopup(auth, provider) }
+  catch(e){
+    if (['auth/popup-blocked','auth/operation-not-supported-in-this-environment','auth/web-storage-unsupported'].includes(e.code)){
+      try{ await fbAuth.signInWithRedirect(auth, provider) }catch(x){ loginMsg(authError(x)) }
+    } else if (e.code !== 'auth/cancelled-popup-request') loginMsg(authError(e));
+  }
+}
+
+async function boot(){
+  render();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(e => console.warn(e));
+  if (firebaseConfig.apiKey.startsWith('YOUR_')) return loginMsg(L('Setup needed: paste your firebaseConfig in index.html (see README).','सेटअप बाक़ी है: index.html में firebaseConfig डालें (README देखें)।'));
+  try{
+    const [appM, authM, storeM] = await Promise.all(['firebase-app.js','firebase-auth.js','firebase-firestore.js'].map(f => import(FB + f)));
+    fbAuth = authM; fbStore = storeM;
+    const app = appM.initializeApp(firebaseConfig);
+    auth = authM.getAuth(app);
+    try{ db = storeM.initializeFirestore(app, { localCache: storeM.persistentLocalCache({ tabManager: storeM.persistentMultipleTabManager() }) }) }
+    catch{ db = storeM.getFirestore(app) }
+    authM.getRedirectResult(auth).catch(e => loginMsg(authError(e)));
+    authM.onAuthStateChanged(auth, u => {
+      unsub?.(); unsub = null;
+      user = u; tab = 'dash';
+      if (modal.open) modal.close();
+      if (u) startSync(); else { S = blank(); ready = false; render(); }
+      $('#loginBtn').disabled = false;
+    });
+  }catch(e){
+    console.warn(e);
+    loginMsg(L('Could not load sign-in. Connect to the internet and reload.','साइन-इन लोड नहीं हुआ। इंटरनेट जोड़कर दोबारा खोलें।'));
+  }
+}
+boot();
+</script>
+</body>
+</html>
